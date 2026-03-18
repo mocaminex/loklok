@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karyid — Guest check-in for Moroccan Airbnb hosts</title>
+    <meta
+      name="description"
+      content="Karyid is a mobile-first SaaS platform for Airbnb hosts and property managers in Morocco. Collect identity data, verify guests, auto-generate fiche de police PDFs, and manage stays in one dashboard."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">K</span>
+            <div>
+              <strong>Karyid</strong>
+              <span>Built for Morocco</span>
+            </div>
+          </div>
+          <a class="ghost-link" href="#contact">Book demo</a>
+        </nav>
+
+        <section class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Mobile-first guest compliance</p>
+            <h1>Turn every Airbnb arrival into a 2-minute compliant check-in.</h1>
+            <p class="hero-text">
+              Karyid helps Moroccan hosts send one smart check-in link, collect CIN or
+              passport details plus a selfie, instantly generate the fiche de police PDF,
+              and track every guest from a single dashboard.
+            </p>
+
+            <div class="cta-row">
+              <a class="primary-btn" href="#contact">Start free trial</a>
+              <a class="secondary-btn" href="#dashboard">See dashboard</a>
+            </div>
+
+            <ul class="trust-list">
+              <li>Guest self check-in</li>
+              <li>CIN / passport capture</li>
+              <li>Automatic fiche de police</li>
+            </ul>
+          </div>
+
+          <div class="hero-preview" aria-label="Karyid product preview across mobile and tablet screens">
+            <div class="preview-stack">
+              <div class="preview-caption">
+                <p class="eyebrow">Live product preview</p>
+                <strong>Mobile guest check-in + tablet host overview</strong>
+              </div>
+
+              <div class="tablet-frame">
+                <div class="tablet-topbar">
+                  <span class="window-dots">
+                    <i></i><i></i><i></i>
+                  </span>
+                  <p>Karyid host workspace</p>
+                  <span class="pill neutral">Multi-property</span>
+                </div>
+                <div class="tablet-screen">
+                  <aside class="tablet-sidebar">
+                    <strong>Karyid</strong>
+                    <ul>
+                      <li class="active">Overview</li>
+                      <li>Guests</li>
+                      <li>Check-ins</li>
+                      <li>Fiche PDFs</li>
+                    </ul>
+                  </aside>
+                  <div class="tablet-main">
+                    <div class="tablet-summary">
+                      <div>
+                        <p class="label">Today’s arrivals</p>
+                        <h3>12 guests across Marrakech, Casablanca, and Essaouira</h3>
+                      </div>
+                      <span class="pill success">9 complete • 3 pending</span>
+                    </div>
+                    <div class="tablet-metrics">
+                      <article>
+                        <p>Check-in links</p>
+                        <strong>128</strong>
+                      </article>
+                      <article>
+                        <p>Verified IDs</p>
+                        <strong>114</strong>
+                      </article>
+                      <article>
+                        <p>PDFs generated</p>
+                        <strong>126</strong>
+                      </article>
+                    </div>
+                    <div class="tablet-table">
+                      <div class="tablet-table-row tablet-table-head">
+                        <span>Guest</span>
+                        <span>Property</span>
+                        <span>Status</span>
+                      </div>
+                      <div class="tablet-table-row">
+                        <span>Leila B.</span>
+                        <span>Riad Noor</span>
+                        <span class="pill success">Ready</span>
+                      </div>
+                      <div class="tablet-table-row">
+                        <span>Youssef & Sara</span>
+                        <span>Casa Marina</span>
+                        <span class="pill warning">Selfie needed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="phone-floating">
+                <div class="phone-frame">
+                  <div class="phone-notch"></div>
+                  <div class="phone-screen">
+                    <div class="status-row">
+                      <span>Check-in link</span>
+                      <span>2 min</span>
+                    </div>
+                    <div class="guest-card">
+                      <div>
+                        <p class="label">Guest</p>
+                        <h3>Amine & Salma</h3>
+                      </div>
+                      <span class="badge">Verified</span>
+                    </div>
+                    <div class="step-list">
+                      <div class="step-item active">
+                        <span>1</span>
+                        <div>
+                          <strong>Upload CIN / Passport</strong>
+                          <p>Front image scanned from mobile</p>
+                        </div>
+                      </div>
+                      <div class="step-item active">
+                        <span>2</span>
+                        <div>
+                          <strong>Take selfie</strong>
+                          <p>Identity match completed instantly</p>
+                        </div>
+                      </div>
+                      <div class="step-item">
+                        <span>3</span>
+                        <div>
+                          <strong>Sign & submit</strong>
+                          <p>Police form PDF generated automatically</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="cta-card">
+                      <p>Property</p>
+                      <strong>Riad Noor, Marrakech</strong>
+                      <button type="button">Continue check-in</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </header>
+
+      <main>
+        <section class="stats-grid">
+          <article>
+            <strong>1 link</strong>
+            <p>sent automatically by WhatsApp, SMS, or email before arrival.</p>
+          </article>
+          <article>
+            <strong>100%</strong>
+            <p>of guest identity details centralized across all reservations.</p>
+          </article>
+          <article>
+            <strong>PDF-ready</strong>
+            <p>fiche de police export prepared for fast filing and archiving.</p>
+          </article>
+        </section>
+
+        <section class="section-block preview-explainer" id="preview">
+          <div class="section-heading">
+            <p class="eyebrow">What you can see now</p>
+            <h2>A clearer visual preview of the actual app experience.</h2>
+            <p class="hero-text">
+              The page now shows both sides of the product: the guest-facing mobile check-in
+              flow and the host-facing tablet workspace used to review arrivals, identity
+              status, and fiche de police exports.
+            </p>
+          </div>
+
+          <div class="preview-grid">
+            <article class="preview-card">
+              <p class="label">Guest side</p>
+              <h3>Mobile-first check-in</h3>
+              <p>
+                Guests complete CIN or passport capture, selfie verification, and submission
+                directly from their phone before arrival.
+              </p>
+            </article>
+            <article class="preview-card">
+              <p class="label">Host side</p>
+              <h3>Tablet-ready operations</h3>
+              <p>
+                Hosts and property managers can monitor pending guests, readiness status,
+                and generated PDFs from a larger operational workspace.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block" id="features">
+          <div class="section-heading">
+            <p class="eyebrow">What hosts can do</p>
+            <h2>Everything needed to simplify check-in and stay compliant.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card accent-orange">
+              <span class="feature-icon">↗</span>
+              <h3>Send a branded guest check-in link</h3>
+              <p>
+                Share one secure link per reservation so guests complete their details on
+                mobile before arrival.
+              </p>
+            </article>
+            <article class="feature-card accent-blue">
+              <span class="feature-icon">ID</span>
+              <h3>Collect identity data in minutes</h3>
+              <p>
+                Capture CIN or passport information, scan document images, and request a
+                selfie for verification.
+              </p>
+            </article>
+            <article class="feature-card accent-green">
+              <span class="feature-icon">PDF</span>
+              <h3>Generate fiche de police automatically</h3>
+              <p>
+                Transform guest entries into a ready-to-download PDF so hosts avoid manual
+                paperwork.
+              </p>
+            </article>
+            <article class="feature-card accent-purple">
+              <span class="feature-icon">◎</span>
+              <h3>Manage all guests in one dashboard</h3>
+              <p>
+                Track arrivals, document status, property occupancy, and archived guest
+                records from a single workspace.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block workflow-block">
+          <div class="section-heading narrow">
+            <p class="eyebrow">How it works</p>
+            <h2>Designed for mobile first, from booking confirmation to police form export.</h2>
+          </div>
+
+          <div class="workflow-list">
+            <article>
+              <span>01</span>
+              <h3>Trigger the link</h3>
+              <p>Create a guest flow per stay and send it instantly after reservation.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Collect and verify</h3>
+              <p>Guests upload CIN or passport details, add a selfie, and confirm their stay.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Generate the fiche</h3>
+              <p>Karyid compiles the stay data into a clean fiche de police PDF automatically.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Monitor from dashboard</h3>
+              <p>Hosts review arrivals, follow pending guests, and export records any time.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block dashboard-block" id="dashboard">
+          <div class="section-heading">
+            <p class="eyebrow">Dashboard concept</p>
+            <h2>A crisp control center for hosts, co-hosts, and property managers.</h2>
+          </div>
+
+          <div class="dashboard-preview">
+            <aside class="sidebar-card">
+              <strong>Karyid OS</strong>
+              <ul>
+                <li class="active">Overview</li>
+                <li>Guests</li>
+                <li>Properties</li>
+                <li>Fiche PDFs</li>
+                <li>Team access</li>
+              </ul>
+            </aside>
+
+            <div class="dashboard-main">
+              <div class="dashboard-top">
+                <div>
+                  <p class="label">Today</p>
+                  <h3>12 arrivals across 4 properties</h3>
+                </div>
+                <span class="pill success">9 verified • 3 pending</span>
+              </div>
+
+              <div class="metric-row">
+                <article>
+                  <p>Check-ins sent</p>
+                  <strong>128</strong>
+                </article>
+                <article>
+                  <p>Verified guests</p>
+                  <strong>114</strong>
+                </article>
+                <article>
+                  <p>PDFs generated</p>
+                  <strong>126</strong>
+                </article>
+              </div>
+
+              <div class="guest-table">
+                <div class="table-head">
+                  <span>Guest</span>
+                  <span>Property</span>
+                  <span>Status</span>
+                </div>
+                <div class="table-row">
+                  <span>Leila B.</span>
+                  <span>Essaouira Medina Loft</span>
+                  <span class="pill success">Ready</span>
+                </div>
+                <div class="table-row">
+                  <span>Youssef & Sara</span>
+                  <span>Casa Marina Apartment</span>
+                  <span class="pill warning">Waiting selfie</span>
+                </div>
+                <div class="table-row">
+                  <span>Daniel M.</span>
+                  <span>Riad Noor</span>
+                  <span class="pill neutral">PDF exported</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block value-block">
+          <div class="value-card large">
+            <p class="eyebrow">Why this concept works</p>
+            <h2>Made for Moroccan hospitality workflows, not generic property software.</h2>
+            <p>
+              The visual direction blends trust, speed, and administrative clarity: warm
+              Moroccan-inspired gradients, mobile-first interactions, and dashboard patterns
+              optimized for hosts who need to act quickly between reservations.
+            </p>
+          </div>
+          <div class="value-stack">
+            <article class="value-card">
+              <h3>For solo hosts</h3>
+              <p>Reduce manual messaging and document chasing before every arrival.</p>
+            </article>
+            <article class="value-card">
+              <h3>For property managers</h3>
+              <p>See every guest, every property, and every generated form in one view.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer-card" id="contact">
+        <div>
+          <p class="eyebrow">Launch-ready concept</p>
+          <h2>Karyid can position itself as the easiest compliance layer for Moroccan stays.</h2>
+        </div>
+        <a class="primary-btn" href="mailto:hello@karyid.ma">hello@karyid.ma</a>
+      </footer>
+    </div>
+  </body>
+</html>
